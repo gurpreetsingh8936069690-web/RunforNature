@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Run For Nature">
+  <rect width="64" height="64" rx="8" fill="#1f4630"/>
+  <g transform="translate(8 8) scale(1.5)">
+    <path d="M28 4C19.5 4 9 8.5 5.6 17.2 3.8 21.8 6.6 27 11.6 27c9 0 16.4-10.4 16.4-23Z" fill="#f6f0e2"/>
+    <path d="M5 28.5c1.3-6.8 5.8-13 12.8-17.6" fill="none" stroke="#e0ae55" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+</svg>
